@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <!-- Bootstrap CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./About.css">
+  <!-- Add this in your <head> -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Nunito+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+      <!-- AOS CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+     <!-- font awsom -->
+       <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+       <!-- FontAwesome CDN -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+
+</head>
+<style>
+  [data-aos] {
+  transition-property: transform, opacity !important;
+  transition-duration: 1300ms !important;
+}
+/* Common transition */
+[data-aos^="rotate-in"] {
+  opacity: 0;
+  transition-property: transform, opacity;
+}
+
+[data-aos^="rotate-in"].aos-animate {
+  opacity: 1;
+}
+
+/* Rotate from Left */
+@keyframes rotateInLeft {
+  from { transform: rotate(-90deg); opacity: 0; }
+  to   { transform: rotate(0deg); opacity: 1; }
+}
+[data-aos="rotate-in-left"].aos-animate {
+  animation: rotateInLeft 1.2s ease-out forwards;
+}
+
+/* Rotate from Right */
+@keyframes rotateInRight {
+  from { transform: rotate(90deg); opacity: 0; }
+  to   { transform: rotate(0deg); opacity: 1; }
+}
+[data-aos="rotate-in-right"].aos-animate {
+  animation: rotateInRight 1.2s ease-out forwards;
+}
+
+/* Rotate from Top */
+@keyframes rotateInUp {
+  from { transform: rotateX(90deg); opacity: 0; }
+  to   { transform: rotateX(0deg); opacity: 1; }
+}
+[data-aos="rotate-in-up"].aos-animate {
+  animation: rotateInUp 1.2s ease-out forwards;
+}
+
+/* Rotate from Bottom */
+@keyframes rotateInDown {
+  from { transform: rotateX(-90deg); opacity: 0; }
+  to   { transform: rotateX(0deg); opacity: 1; }
+}
+[data-aos="rotate-in-down"].aos-animate {
+  animation: rotateInDown 1.2s ease-out forwards;
+}
+
+</style>
+
+<body>
+  <!-- Custom Cursor -->
+  <div id="customCursor">
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+  </div>
+  <!-- Mouse Follow Effect -->
+  <div id="mouseFollower"></div>
+  <!-- Navbar -->
+   <nav class="navbar navbar-expand-lg custom-navbar">
+        <div class="container-fluid">
+                <img class="logo" src="./images/logo-main.png" alt="">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="./Index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./About.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./Service.html">Our Expertise</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./Project.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./Team.html">Team</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./Event.html">Events</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./Contact.html">Contact</a></li>
+                      <li class="nav-item"><a class="nav-link" href="./Staff.html">Staff Augmentation</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="./Contact.html " class="btn custom-btn">Get in Touch</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+  <!-- services heroo section -->
+  <section class="about-hero" id="about-hero">
+    <div class="hero-particles"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="breadcrumb">
+          <!-- <span><a href="index.html">Home</a></span>
+          <span class="separator">•</span>
+          <span>Services</span> -->
+        </div>
+        <h1 class="hero-title">
+          <span class="title-line" data-aos="flip-up" data-aos-delay="200">Empowering Businesses</span>
+          <span class="title-line" data-aos="zoom-out" data-aos-delay="400">with Digital Excellence</span>
+        </h1>
+        <p class="hero-subtitle" data-aos="zoom-in-down">
+          At <strong>Technical Force</strong>, we deliver innovative digital solutions that transform your ideas
+          into impactful realities. From web development to branding and digital marketing,
+          we craft strategies that drive growth, strengthen your presence, and keep you ahead of the curve.
+        </p>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Overview Section -->
+  <section class="services-overview">
+    <div class="container">
+      <div class="overview-text">
+        <h2 class="section-title" data-aos="flip-up" data-aos-delay="200">Why Choose Technical Force?</h2>
+        <p class="overview-description" data-aos="zoom-out" data-aos-delay="400">
+          At Technical Force, we bring together innovation, expertise, and dedication to deliver solutions that empower
+          businesses and drive digital success. With a client-first approach, we ensure every project reflects quality,
+          reliability, and long-term value.
+        </p>
+
+        <div class="overview-features cards-layout">
+          <div class="feature-card" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+            <div class="feature-icon" data-aos="fade-right">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 data-aos="fade-left">Quality Excellence</h3>
+            <p data-aos="fade-right">
+              We follow strict quality standards and testing processes to ensure every solution is reliable, efficient,
+              and scalable.
+            </p>
+          </div>
+
+          <div class="feature-card" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+            <div class="feature-icon" data-aos="fade-right">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+              </svg>
+            </div>
+            <h3 data-aos="fade-left">On-Time Delivery</h3>
+            <p data-aos="fade-right">
+              Our team is committed to delivering projects within deadlines—without compromising on performance or
+              creativity.
+            </p>
+          </div>
+
+          <div class="feature-card" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+            <div class="feature-icon" data-aos="fade-right">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <h3 data-aos="fade-left">Dedicated Support</h3>
+            <p data-aos="fade-right">
+              We provide continuous support and maintenance to keep your digital presence running seamlessly.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- slider -->
+<section class="industries py-5">
+  <div class="container text-center">
+    <h2 class="section-title mb-3">Industries We Serve</h2>
+    <p class="section-subtitle mb-5">
+      We provide tailored digital solutions to empower diverse industries.
+    </p>
+
+    <!-- Auto Slider -->
+    <div class="slider">
+      <div class="slider-track">
+        <div class="slide"><i class="fas fa-store"></i><p>E-Commerce</p></div>
+        <div class="slide"><i class="fas fa-cogs"></i><p>On Demand</p></div>
+        <div class="slide"><i class="fas fa-wallet"></i><p>Fintech</p></div>
+        <div class="slide"><i class="fas fa-heartbeat"></i><p>Healthcare</p></div>
+        <div class="slide"><i class="fas fa-graduation-cap"></i><p>Education</p></div>
+        <div class="slide"><i class="fas fa-truck"></i><p>Logistics</p></div>
+        <div class="slide"><i class="fas fa-microchip"></i><p>Telecom</p></div>
+        <div class="slide"><i class="fas fa-solar-panel"></i><p>Solar</p></div>
+        <div class="slide"><i class="fas fa-car"></i><p>Automotive</p></div>
+        <div class="slide"><i class="fas fa-chart-line"></i><p>Taxation</p></div>
+
+        <!-- Duplicate for infinite loop -->
+        <div class="slide"><i class="fas fa-store"></i><p>E-Commerce</p></div>
+        <div class="slide"><i class="fas fa-cogs"></i><p>On Demand</p></div>
+        <div class="slide"><i class="fas fa-wallet"></i><p>Fintech</p></div>
+        <div class="slide"><i class="fas fa-heartbeat"></i><p>Healthcare</p></div>
+        <div class="slide"><i class="fas fa-graduation-cap"></i><p>Education</p></div>
+        <div class="slide"><i class="fas fa-truck"></i><p>Logistics</p></div>
+        <div class="slide"><i class="fas fa-microchip"></i><p>Telecom</p></div>
+        <div class="slide"><i class="fas fa-solar-panel"></i><p>Solar</p></div>
+        <div class="slide"><i class="fas fa-car"></i><p>Automotive</p></div>
+        <div class="slide"><i class="fas fa-chart-line"></i><p>Taxation</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Our Process Section -->
+  <section class="process-section">
+    <div class="container">
+      <h2 class="process-title" data-aos="zoom-out" data-aos-delay="400">Our Process</h2>
+      <div class="row">
+        <!-- 1 -->
+        <div class="col-md-6 process-col" data-aos="flip-up" data-aos-delay="200">
+          <div class="process-step">
+            <div class="step-number" data-aos="fade-up-left">01</div>
+            <div class="step-content">
+              <h5 data-aos="fade-down">Discovery</h5>
+              <p data-aos="fade-right">We analyze your business needs and goals to create a comprehensive project strategy.</p>
+            </div>
+          </div>
+        </div>
+<!-- 2 -->
+        <div class="col-md-6 process-col" data-aos="flip-up" data-aos-delay="200">
+          <div class="process-step">
+            <div class="step-number" data-aos="fade-up-left">02</div>
+            <div class="step-content">
+              <h5 data-aos="fade-down">Planning</h5>
+              <p data-aos="fade-right">Detailed project planning with timelines, milestones, and resource allocation.</p>
+            </div>
+          </div>
+        </div>
+<!-- 3 -->
+        <div class="col-md-6 process-col" data-aos="flip-right">
+          <div class="process-step">
+            <div class="step-number" data-aos="fade-up">03</div>
+            <div class="step-content">
+              <h5 data-aos="fade-right">Design</h5>
+              <p data-aos="fade-down">Creating wireframes, mockups, and prototypes to visualize the final product.</p>
+            </div>
+          </div>
+        </div>
+<!-- 4 -->
+        <div class="col-md-6 process-col" data-aos="flip-right">
+          <div class="process-step">
+            <div class="step-number" data-aos="fade-up">04</div>
+            <div class="step-content">
+              <h5 data-aos="fade-right">Development</h5>
+              <p data-aos="fade-down">Building the solution using cutting-edge technologies and best practices.</p>
+            </div>
+          </div>
+        </div>
+<!-- 5 -->
+        <div class="col-md-6 process-col" data-aos="zoom-in-up">
+          <div class="process-step">
+            <div class="step-number" data-aos="zoom-in-down">05</div>
+            <div class="step-content">
+              <h5 data-aos="zoom-in-left">Testing</h5>
+              <p data-aos="zoom-in-right">Rigorous testing to ensure quality, performance, and security standards.</p>
+            </div>
+          </div>
+        </div>
+<!-- 6 -->
+        <div class="col-md-6 process-col" data-aos="zoom-in-up">
+          <div class="process-step">
+            <div class="step-number" data-aos="zoom-in-down">06</div>
+            <div class="step-content">
+              <h5 data-aos="zoom-in-left">Launch</h5>
+              <p data-aos="zoom-in-right">Deployment and launch with ongoing support and maintenance.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- our expertise -->
+  <section class="tf-expertise-section py-5">
+    <div class="container text-center">
+      <h2 class="section-title mb-5" data-aos="rotate-in-left">Our Expertise</h2>
+
+      <!-- Software Development -->
+      <div class="expertise-block mb-5">
+        <h5 class="expertise-heading" data-aos="fade-left">Software Development</h5>
+        <div class="expertise-tags d-flex flex-wrap justify-content-center" data-aos="rotate-in-down">
+          <span class="tag">DevOps</span>
+          <span class="tag">Web App Development</span>
+          <span class="tag">Custom Desktop Development</span>
+          <span class="tag">Mobile Application Development</span>
+          <span class="tag">Embedded Software Development</span>
+        </div>
+      </div>
+
+      <!-- Consultation Services -->
+      <div class="expertise-block mb-5">
+        <h5 class="expertise-heading" data-aos="rotate-in-up">Digital Marketing</h5>
+        <div class="expertise-tags d-flex flex-wrap justify-content-center" data-aos="flip-left"
+          data-aos-easing="ease-out-cubic"
+          data-aos-duration="2000">
+          <span class="tag">Social Media Management</span>
+          <span class="tag">Graphic Designing</span>
+          <span class="tag">Vide Editing</span>
+          <span class="tag">Meta Ads</span>
+        </div>
+      </div>
+      <!-- digitla integration -->
+           <!-- AI Solutions -->
+      <div class="expertise-block mb-5">
+        <h5 class="expertise-heading" data-aos="rotate-in-right">Digital Integration</h5>
+        <div class="expertise-tags d-flex flex-wrap justify-content-center" data-aos="zoom-in-left">
+          <span class="tag">Cloud Integration</span>
+          <span class="tag">ERP & CRM Integration</span>
+          <span class="tag">Data Integration & ET</span>
+          <span class="tag">AI Software Development</span>
+          <span class="tag">IoT Integration</span>
+        </div>
+      </div>
+
+      <!-- AI Solutions -->
+      <div class="expertise-block mb-5">
+        <h5 class="expertise-heading" data-aos="rotate-in-right">AI Solutions</h5>
+        <div class="expertise-tags d-flex flex-wrap justify-content-center" data-aos="zoom-in-left">
+          <span class="tag">MLOps</span>
+          <span class="tag">Big Data</span>
+          <span class="tag">Generative AI</span>
+          <span class="tag">AI Software Development</span>
+          <span class="tag">Power BI</span>
+          <span class="tag">DevSecOps</span>
+        </div>
+      </div>
+      <!-- Apis  -->
+        <div class="expertise-block mb-5">
+        <h5 class="expertise-heading" data-aos="fade-left">API's</h5>
+        <div class="expertise-tags d-flex flex-wrap justify-content-center" data-aos="rotate-in-down">
+          <span class="tag">RESTful APIs</span>
+          <span class="tag">GraphQL APIs</span>
+          <span class="tag">SOAP APIs</span>
+          <span class="tag">gRPC APIs</span>
+          <span class="tag">Microservices-based APIs</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- technology stack -->
+<div class="technology-stack-section">
+  <div class="container my-5">
+    <h2>Innovation Beyond Limits</h2>
+    <p>Providing best-in-class technology stack to provide you with quality and excellence in software development, digital products, and cybersecurity. Here are some top highlights from the countless list of technology stacks:</p>
+    <div class="row">
+      <!-- Left Side Tabs -->
+      <div class="col-md-6">
+        <ul class="nav flex-column" id="techTabs" role="tablist">
+          <li class="tabs-btn">
+            <a class="nav-link active" id="tech-tab" data-bs-toggle="tab" href="#tech" role="tab" aria-controls="tech" aria-selected="true">Tech and Development</a>
+          </li>
+          <li class="tabs-btn">
+            <a class="nav-link" id="data-science-tab" data-bs-toggle="tab" href="#data-science" role="tab" aria-controls="data-science" aria-selected="false">Data Science</a>
+          </li>
+          <li class="tabs-btn">
+            <a class="nav-link" id="design-tab" data-bs-toggle="tab" href="#design" role="tab" aria-controls="design" aria-selected="false">Digital Product and Design</a>
+          </li>
+          <li class="tabs-btn">
+            <a class="nav-link" id="compliance-tab" data-bs-toggle="tab" href="#compliance" role="tab" aria-controls="compliance" aria-selected="false">Compliance and Regulation</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Right Side Tab Content -->
+      <div class="col-md-6">
+        <div class="tab-content" id="techTabsContent">
+          <!-- Tech and Development -->
+          <div class="tab-pane fade show active" id="tech" role="tabpanel" aria-labelledby="tech-tab">
+            <h4>Tech and Development</h4>
+            <div class="row">
+              <div class="col-12">
+                <ul class="list-unstyled">
+                  <li><i class="fas fa-check-circle"></i> React.js</li>
+                  <li><i class="fas fa-check-circle"></i> Vue.js</li>
+                  <li><i class="fas fa-check-circle"></i> Python</li>
+                  <li><i class="fas fa-check-circle"></i> JavaScript</li>
+                  <li><i class="fas fa-check-circle"></i> MySQL</li>
+                  <li><i class="fas fa-check-circle"></i> PHP</li>
+                  <li><i class="fas fa-check-circle"></i> Django</li>
+                  <li><i class="fas fa-check-circle"></i> PostgresSQL</li>
+                  <li><i class="fas fa-check-circle"></i> Node.js</li>
+                  <li><i class="fas fa-check-circle"></i> Angular</li>
+                  <li><i class="fas fa-check-circle"></i> HTML</li>
+                  <li><i class="fas fa-check-circle"></i> React Native</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Data Science -->
+          <div class="tab-pane fade" id="data-science" role="tabpanel" aria-labelledby="data-science-tab">
+            <h4>Data Science</h4>
+            <div class="row">
+              <div class="col-12">
+                <ul class="list-unstyled">
+                  <li><i class="fas fa-check-circle"></i> SVM</li>
+                  <li><i class="fas fa-check-circle"></i> Random Forest</li>
+                  <li><i class="fas fa-check-circle"></i> LSTM</li>
+                  <li><i class="fas fa-check-circle"></i> Naive Bayes</li>
+                  <li><i class="fas fa-check-circle"></i> CNN</li>
+                  <li><i class="fas fa-check-circle"></i> KNN</li>
+                  <li><i class="fas fa-check-circle"></i> Linear Regression</li>
+                  <li><i class="fas fa-check-circle"></i> RNN</li>
+                  <li><i class="fas fa-check-circle"></i> K-Means</li>
+                  <li><i class="fas fa-check-circle"></i> Autoencoder</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Digital Product and Design -->
+          <div class="tab-pane fade" id="design" role="tabpanel" aria-labelledby="design-tab">
+            <h4>Digital Product and Design</h4>
+            <div class="row">
+              <div class="col-12">
+                <ul class="list-unstyled">
+                  <li><i class="fas fa-check-circle"></i> Photoshop</li>
+                  <li><i class="fas fa-check-circle"></i> Sketch</li>
+                  <li><i class="fas fa-check-circle"></i> After Effects</li>
+                  <li><i class="fas fa-check-circle"></i> Illustrator</li>
+                  <li><i class="fas fa-check-circle"></i> Invision Studio</li>
+                  <li><i class="fas fa-check-circle"></i> Premier HTML</li>
+                  <li><i class="fas fa-check-circle"></i> Google Docs</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Compliance and Regulation -->
+          <div class="tab-pane fade" id="compliance" role="tabpanel" aria-labelledby="compliance-tab">
+            <h4>Compliance and Regulation</h4>
+            <div class="row">
+              <div class="col-12">
+                <ul class="list-unstyled">
+                  <li><i class="fas fa-check-circle"></i> International Regulatory Compliance</li>
+                  <li><i class="fas fa-check-circle"></i> Business Impact Analysis</li>
+                  <li><i class="fas fa-check-circle"></i> Compliance Management and Audits</li>
+                  <li><i class="fas fa-check-circle"></i> Proactive Regulatory Vigilance</li>
+                  <li><i class="fas fa-check-circle"></i> Regulatory Reports</li>
+                  <li><i class="fas fa-check-circle"></i> Information and Data Flow Mappings</li>
+                  <li><i class="fas fa-check-circle"></i> Risk Assessment</li>
+                  <li><i class="fas fa-check-circle"></i> Governance Risk and Control</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+  <!-- FAQ Section -->
+  <section class="faq-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title" data-aos="rotate-in-up">Frequently Asked Questions</h2>
+        <p class="section-subtitle" data-aos="rotate-in-down">
+          Common questions about Technical Force services and process
+        </p>
+      </div>
+      <div class="faq-container">
+        <div class="faq-item" data-aos="flip-up">
+          <div class="faq-question">
+            <h3 data-aos="fade-left">What kind of support do you provide after project launch?</h3>
+            <button class="faq-toggle" data-aos="fade-right">+</button>
+          </div>
+          <div class="faq-answer">
+            <p>
+              We provide continuous support including performance monitoring,
+              security updates, bug fixes, backups, and feature enhancements. Our
+              support packages are flexible to match your business needs.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item" data-aos="flip-left">
+          <div class="faq-question">
+            <h3 data-aos="fade-right">Do you work with startups as well as enterprises?</h3>
+            <button data-aos="fade-left" class="faq-toggle">+</button>
+          </div>
+          <div class="faq-answer">
+            <p>
+              Yes! Technical Force partners with startups, SMEs, and enterprises.
+              Our scalable solutions adapt to your business stage and future growth
+              goals.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-aos="rotate-in-up" data-aos-duration="1500">
+          <div class="faq-question">
+            <h3 data-aos="fade-left">Can you improve or fix an existing project?</h3>
+            <button class="faq-toggle" data-aos="fade-right">+</button>
+          </div>
+          <div class="faq-answer">
+            <p>
+              Absolutely. We specialize in code review, performance optimization,
+              redesigns, and adding new features to existing digital solutions.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-aos="rotate-in-down" data-aos-duration="1600">
+          <div class="faq-question">
+            <h3 data-aos="fade-right">Which technologies do you use?</h3>
+            <button data-aos="fade-left" class="faq-toggle">+</button>
+          </div>
+          <div class="faq-answer">
+            <p>
+              We work with modern tech stacks including React, Angular, Node.js,
+              Python, PHP/Laravel, and cloud platforms like AWS, Azure, and GCP.
+              We always pick the best tools for your project’s success.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo" data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
+                        <img class="footer-logo" src="./images/logo-main.png" alt="Logo">
+                    </div>
+                    <p class="footer-description" data-aos="fade-right" data-aos-offset="300"
+                        data-aos-easing="ease-in-sine">
+                        At Technical Force, we craft digital solutions that inspire and engage, helping businesses
+                        achieve their vision with innovation and precision
+                    </p>
+                    <div class="social-links" data-aos="flip-left" data-aos-easing="ease-out-cubic"
+                        data-aos-duration="2000">
+                        <a href="#" class="social-link facebook" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link linkedin" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link youtube" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z">
+                                </path>
+                                <polygon points="9.75,15.02 15.5,11.75 9.75,8.48"></polygon>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link twitter" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link instagram" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section" data-aos="flip-left" data-aos-easing="ease-out-cubic"
+                    data-aos-duration="2000">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="./Index.html">Home</a></li>
+                        <li><a href="./About.html">About Us</a></li>
+                        <li><a href="./Service.html">Services</a></li>
+                        <li><a href="./Project.html">Projects</a></li>
+                        <li><a href="./Team.html">Team</a></li>
+                        <li><a href="./Contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section" data-aos="flip-left" data-aos-easing="ease-out-cubic"
+                    data-aos-duration="2000">
+                    <h3 class="footer-title">Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="">Web Development</a></li>
+                        <li><a href="">Mobile Apps</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section" data-aos="flip-left" data-aos-easing="ease-out-cubic"
+                    data-aos-duration="2000">
+                    <h3 class="footer-title">Contact Info</h3>
+                    <div class="footer-contact">
+                        <p>technicalforcepk@gmail.com</p>
+                        <p>03417025881</p>
+                        <p>A2 Block Gulberg 3 Near Hardees Lahore</p>
+                        <p>2575 CHURCHHILL LN SAGINAW, MICHIGAN USA</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+           <div class="footer-bottom">
+                <p>&copy; 2025 TechnicalForce. All rights reserved.</p>
+            </div>
+    </footer>
+ 
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="main.js"></script>
+   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1200, // 1200ms = 1.2 seconds
+    easing: 'ease-in-out',
+    once: true
+  });
+</script>
+</body>
+</html>

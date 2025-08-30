@@ -1,0 +1,89 @@
+body {
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+.custom-testimonial-section {
+  background-color: white;
+}
+.custom-testimonial-section .custom-section-heading {
+  font-family: "Oleo Script", system-ui;
+  font-size: 2.5rem;
+  color: #012840;
+  text-shadow: 0 8px 25px rgba(99, 102, 241, 0.5);
+}
+.custom-testimonial-section .custom-testimonial-card {
+  background: #012840;
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  margin: 0.5rem;
+  transition: all 0.3s ease-in-out;
+  min-height: 320px;
+}
+.custom-testimonial-section .custom-testimonial-card .custom-testimonial-img {
+  font-size: 60px;
+  margin-bottom: 1rem;
+  color: #667eea;
+}
+.custom-testimonial-section .custom-testimonial-card .custom-name {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 0.5rem;
+}
+.custom-testimonial-section .custom-testimonial-card .custom-stars {
+  color: gold;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+.custom-testimonial-section .custom-testimonial-card .custom-review {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #ddd;
+}
+.custom-testimonial-section .carousel-control-prev-icon,
+.custom-testimonial-section .carousel-control-next-icon {
+  filter: invert(1);
+}
+
+.erp-card {
+  color: white;
+  padding: 25px;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  background: #012840;
+}
+.erp-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(99, 102, 241, 0.5);
+}
+.erp-card .erp-number {
+  width: 55px;
+  height: 55px;
+  background: linear-gradient(135deg, #042461, #5AB2FF);
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  position: absolute;
+  top: -18px;
+  left: -18px;
+}
+.erp-card .erp-title {
+  font-family: "Oleo Script", system-ui;
+  font-size: 22px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: white;
+}
+.erp-card .erp-text {
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+}/*# sourceMappingURL=project.css.map */

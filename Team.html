@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./Style.scss">
+    <!-- Add this in your <head> -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Nunito+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+  <!-- Bootstrap Icons (for socials) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="./Team.scss">
+  <link rel="stylesheet" href="./Team.css">
+  <!-- AOS CSS -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div id="customCursor">
+        <div class="cursor-dot"></div>
+        <div class="cursor-outline"></div>
+    </div>
+    <!-- Mouse Follow Effect -->
+    <div id="mouseFollower"></div>
+        <!-- Navbar -->
+   <nav class="navbar navbar-expand-lg custom-navbar">
+        <div class="container-fluid">
+                <img class="logo" src="./images/logo-main.png" alt="">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="./Index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./About.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./Service.html">Our Expertise</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./Project.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./Team.html">Team</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./Event.html">Events</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./Contact.html">Contact</a></li>
+                      <li class="nav-item"><a class="nav-link" href="./Staff.html">Staff Augmentation</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="./Contact.html " class="btn custom-btn">Get in Touch</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+  <!-- ===== Hero ===== -->
+  <header class="tfx-hero">
+    <div class="container">
+      <div class="tfx-hero-inner">
+        <h1 class="tfx-title" data-aos="fade-down">Meet the <span>Technical Force</span> Team</h1>
+        <p class="tfx-sub" data-aos="fade-up">Engineers, designers & problem solvers building reliable digital products.</p>
+      </div>
+    </div>
+    <div class="tfx-hero-lines" aria-hidden="true"></div>
+  </header>
+
+  <!-- ===== Filter Bar ===== -->
+  <section class="tfx-filterbar py-4">
+    <div class="container">
+      <div class="row gy-3 align-items-center">
+        <div class="col-lg-6">
+          <!-- <div class="tfx-chipset" id="tfxFilterSet">
+            <button class="tfx-chip is-active" data-filter="all">All</button>
+            <button class="tfx-chip" data-filter="engineering">Engineering</button>
+            <button class="tfx-chip" data-filter="design">Design</button>
+            <button class="tfx-chip" data-filter="product">Product</button>
+            <button class="tfx-chip" data-filter="qa">QA</button>
+          </div> -->
+        </div>
+        <div class="col-lg-6">
+          <div class="tfx-searchwrap">
+            <!-- <i class="bi bi-search"></i> -->
+            <!-- <input id="tfxSearch" type="" class="tfx-search" placeholder="" /> -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Team Grid ===== -->
+  <main class="tfx-team py-5">
+    <div class="container founder-main mb-5" >
+      <div class="row">
+        <div class="col-md-6" data-aos="fade-down-right">
+          <img src="./images/Founder.jpg" alt="">
+        </div>
+        <div class="col-md-6">
+          <p class="mt-3" data-aos="fade-down-left">Our vision of becoming the foremost Solution Provider continues to guide our efforts in generating new value and delivering optimal solutions for our clients. We are dedicated to maximizing value by strategically expanding our business portfolio across both established and emerging areas.</p>
+          <h4 data-aos="fade-left">Message from</h4>
+          <p class="ofc" data-aos="fade-right">Technical Force</p>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+   <h1 class="tfx-content mb-5" data-aos="fade-down">Our Team Members</h1>
+      <div class="row g-4" id="tfxTeamGrid">
+        <!-- Card -->
+        <div class="col-12 col-sm-6 col-lg-4 col-xl-4" data-role="engineering" 
+        data-name="Ammar Farooqi"
+         data-keywords="react node mern lead"
+         >
+          <article class="tfx-card" data-aos="flip-left">
+            <div class="tfx-avatar" data-aos="fade-right">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=600&auto=format&fit=crop" alt="Ammar Farooqi">
+            </div>
+            <h3 class="tfx-name" data-aos="fade-left">Ammara</h3>
+            <p class="tfx-role" data-aos="fade-up-right">Lead MERN Engineer</p>
+            <ul class="tfx-meta" data-aos="fade-up-left">
+              <li>React • Node • AWS</li>
+              <li>Lahore, PK</li>
+            </ul>
+            <div class="tfx-socials" data-aos="fade-down-right">
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+              <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            </div>
+            <button class="tfx-cta" id="tfxSearch" data-modal='{
+              "name":"Ammar Farooqi",
+              "role":"Lead MERN Engineer",
+              "bio":"Building resilient web apps at scale. Loves clean architecture & DX.",
+              "skills":["React","Node","TypeScript","AWS","Docker"]
+            }' data-aos="fade-down-left">Quick View</button>
+          </article>
+        </div>
+
+        <!-- Repeat with different data -->
+        <div class="col-12 col-sm-6 col-lg-4 col-xl-4" data-role="design" data-name="Farwa Malik" data-keywords="ui ux bootstrap scss">
+          <article class="tfx-card" data-aos="flip-left">
+            <div class="tfx-avatar" data-aos="fade-right">
+              <img src="./images/profile.jpeg" alt="Farwa Malik">
+            </div>
+            <h3 class="tfx-name" data-aos="fade-left">Farwa Malik</h3>
+            <p class="tfx-role" data-aos="fade-up-right">UI/UX & Front-End-Developer</p>
+            <ul class="tfx-meta" data-aos="fade-up-left">
+              <li>Bootstrap • SCSS • Figma</li>
+              <li>Faisalabad, PK</li>
+            </ul>
+            <div class="tfx-socials" data-aos="fade-down-right">
+              <a href="#"><i class="bi bi-behance"></i></a>
+              <a href="#"><i class="bi bi-dribbble"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+            </div>
+            <button class="tfx-cta" data-modal='{
+              "name":"Farwa Malik",
+              "role":"UI/UX & Front-End",
+              "bio":"Pixel-perfect interfaces with smooth interactions and performance.",
+              "skills":["Figma","SCSS","Bootstrap","React","GSAP"]
+            }' data-aos="fade-down-left">Quick View</button>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4 col-xl-4" data-role="product" data-name="Danish Ali" data-keywords="product manager roadmap">
+          <article class="tfx-card" data-aos="flip-left">
+            <div class="tfx-avatar" data-aos="fade-right">
+              <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=600&auto=format&fit=crop" alt="Danish Ali">
+            </div>
+            <h3 class="tfx-name" data-aos="fade-left">Danish Ali</h3>
+            <p class="tfx-role" data-aos="fade-up-right">Product Manager</p>
+            <ul class="tfx-meta" data-aos="fade-up-left">
+              <li>Discovery • Roadmaps</li>
+              <li>Remote</li>
+            </ul>
+            <div class="tfx-socials">
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+              <a href="#"><i class="bi bi-envelope"></i></a>
+            </div>
+            <button class="tfx-cta" data-modal='{
+              "name":"Danish Ali",
+              "role":"Product Manager",
+              "bio":"Turns customer pains into shippable solutions with measurable impact.",
+              "skills":["Strategy","Analytics","Jira","A/B Testing"]
+            }' data-aos="fade-down-left">Quick View</button>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4 col-xl-4" data-role="qa" data-name="Hira Akhtar" data-keywords="qa automation cypress">
+          <article class="tfx-card" data-aos="flip-left">
+            <div class="tfx-avatar" data-aos="fade-right">
+              <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&w=600&auto=format&fit=crop" alt="Hira Akhtar">
+            </div>
+            <h3 class="tfx-name" data-aos="fade-left">Hira Akhtar</h3>
+            <p class="tfx-role" data-aos="fade-up-right">QA Automation</p>
+            <ul class="tfx-meta" data-aos="fade-up-left">
+              <li>Cypress • Playwright</li>
+              <li>Lahore, PK</li>
+            </ul>
+            <div class="tfx-socials" data-aos="fade-down-right">
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+              <a href="#"><i class="bi bi-git"></i></a>
+            </div>
+            <button class="tfx-cta" data-modal='{
+              "name":"Hira Akhtar",
+              "role":"QA Automation",
+              "bio":"Prevents bugs before they reach production. Obsessed with coverage.",
+              "skills":["Cypress","Playwright","API Testing","CI"]
+            }' data-aos="fade-down-left">Quick View</button>
+          </article>
+        </div>
+
+        <!-- add more members by duplicating the col block -->
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== Modal ===== -->
+  <div class="modal fade tfx-modal" id="tfxMemberModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content tfx-modal-content" data-aos="flip-left">
+        <button class="btn-close tfx-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        <div class="row g-4">
+          <div class="col-md-5">
+            <div class="tfx-modal-avatar" data-aos="fade-right">
+              <img id="tfxModalImg" src="" alt="">
+            </div>
+          </div>
+          <div class="col-md-7">
+            <h3 id="tfxModalName" class="tfx-modal-name" data-aos="fade-left"></h3>
+            <p id="tfxModalRole" class="tfx-modal-role" data-aos="fade-right"></p>
+            <p id="tfxModalBio" class="tfx-modal-bio"></p>
+            <div id="tfxModalSkills" class="tfx-skillset"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo" data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
+                        <img class="footer-logo" src="./images/logo-main.png" alt="Logo">
+                    </div>
+                    <p class="footer-description" data-aos="fade-right" data-aos-offset="300"
+                        data-aos-easing="ease-in-sine">
+                        At Technical Force, we craft digital solutions that inspire and engage, helping businesses
+                        achieve their vision with innovation and precision
+                    </p>
+                    <div class="social-links" data-aos="flip-left" data-aos-easing="ease-out-cubic"
+                        data-aos-duration="2000">
+                        <a href="#" class="social-link facebook" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link linkedin" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link youtube" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z">
+                                </path>
+                                <polygon points="9.75,15.02 15.5,11.75 9.75,8.48"></polygon>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link twitter" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link instagram" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section" data-aos="flip-left" data-aos-easing="ease-out-cubic"
+                    data-aos-duration="2000">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="./Index.html">Home</a></li>
+                        <li><a href="./About.html">About Us</a></li>
+                        <li><a href="./Service.html">Services</a></li>
+                        <li><a href="./Project.html">Projects</a></li>
+                        <li><a href="./Team.html">Team</a></li>
+                        <li><a href="./Contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section" data-aos="flip-left" data-aos-easing="ease-out-cubic"
+                    data-aos-duration="2000">
+                    <h3 class="footer-title">Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="">Web Development</a></li>
+                        <li><a href="">Mobile Apps</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section" data-aos="flip-left" data-aos-easing="ease-out-cubic"
+                    data-aos-duration="2000">
+                    <h3 class="footer-title">Contact Info</h3>
+                    <div class="footer-contact">
+                        <p>technicalforcepk@gmail.com</p>
+                        <p>03417025881</p>
+                        <p>A2 Block Gulberg 3 Near Hardees Lahore</p>
+                        <p>2575 CHURCHHILL LN SAGINAW, MICHIGAN USA</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+           <div class="footer-bottom">
+                <p>&copy; 2025 TechnicalForce. All rights reserved.</p>
+            </div>
+    </footer>
+
+
+      <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="main.js"></script>
+    
+<script>
+    // --- Filter by department ---
+const chips = document.querySelectorAll('.tfx-chip');
+const gridItems = document.querySelectorAll('#tfxTeamGrid > [data-role]');
+
+chips.forEach(chip => {
+  chip.addEventListener('click', () => {
+    chips.forEach(c => c.classList.remove('is-active'));
+    chip.classList.add('is-active');
+
+    const value = chip.getAttribute('data-filter');
+    gridItems.forEach(item => {
+      const role = item.getAttribute('data-role');
+      const show = (value === 'all') ? true : role === value;
+      item.style.display = show ? '' : 'none';
+    });
+  });
+});
+
+// --- Search by name/role/keywords ---
+const searchInput = document.getElementById('tfxSearch');
+searchInput.addEventListener('input', (e) => {
+  const q = e.target.value.trim().toLowerCase();
+  gridItems.forEach(item => {
+    const inText = (
+      (item.getAttribute('data-name') || '').toLowerCase().includes(q) ||
+      (item.getAttribute('data-role') || '').toLowerCase().includes(q) ||
+      (item.getAttribute('data-keywords') || '').toLowerCase().includes(q)
+    );
+    item.style.display = inText ? '' : 'none';
+  });
+});
+
+// --- Quick View Modal ---
+const modalEl = document.getElementById('tfxMemberModal');
+const modal = new bootstrap.Modal(modalEl);
+document.querySelectorAll('.tfx-cta').forEach(btn => {
+  btn.addEventListener('click', (e) => {
+    const data = JSON.parse(btn.getAttribute('data-modal'));
+    const card = btn.closest('.tfx-card');
+    const img = card.querySelector('.tfx-avatar img')?.src || '';
+    // populate
+    document.getElementById('tfxModalImg').src = img;
+    document.getElementById('tfxModalName').textContent = data.name || '';
+    document.getElementById('tfxModalRole').textContent = data.role || '';
+    document.getElementById('tfxModalBio').textContent = data.bio || '';
+    const skillsWrap = document.getElementById('tfxModalSkills');
+    skillsWrap.innerHTML = '';
+    (data.skills || []).forEach(s => {
+      const chip = document.createElement('span');
+      chip.className = 'tfx-skill';
+      chip.textContent = s;
+      skillsWrap.appendChild(chip);
+    });
+    modal.show();
+  });
+});
+
+</script>
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1200,   // animation ka time
+    offset: 100,      // scroll hone ke baad trigger
+    once: true        // ek dafa hi chale
+  });
+</script>
+
+</body>
+</html>
